@@ -1,0 +1,1 @@
+DROP FUNCTION IF EXISTS public.complete_case_attempt(uuid, text, boolean, integer, integer, integer, text, text[], text[], text[], text[], jsonb, text);

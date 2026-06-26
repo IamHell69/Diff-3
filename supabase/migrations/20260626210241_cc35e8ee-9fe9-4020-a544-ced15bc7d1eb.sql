@@ -1,0 +1,2 @@
+create policy "feedback_select_admin" on public.feedback for select to authenticated using (public.has_role(auth.uid(), 'admin'));
+create policy "analytics_select_admin" on public.analytics_events for select to authenticated using (public.has_role(auth.uid(), 'admin'));
